@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="ru">
+<head><meta charset="utf-8"><title>Native Splash Switch</title></head>
+<body>
+<h2>Переключатель заставки Krita</h2>
+<p>Заменяет картинку и подпись автора на штатном экране загрузки. Логотип,
+версия и статус загрузки остаются. Поддерживается Krita 5.3.5
+(git 1706bc8) для Windows x64, установленная в стандартную папку.</p>
+<ol>
+  <li>Включите модуль и перезапустите Krita.</li>
+  <li>Откройте <b>Сервис → Сценарии → Заставка Krita…</b>.</li>
+  <li>Спрячьте слой разметки в splash.kra и экспортируйте фон в splash.png.
+  Пустое поле подписи оставляет штатный текст.</li>
+  <li>Нажмите <b>Обновить заставку</b> или <b>Вернуть штатную</b>.
+  После запроса Windows закройте все экземпляры Krita и дождитесь результата.</li>
+</ol>
+<p>При замене подписи DLL становятся недействительными. Откат восстанавливает
+резервные оригиналы. Изменения применяются только по кнопке.</p>
+<h3>English</h3>
+<p>Replace or restore Krita's startup artwork and artist credit under
+<b>Tools → Scripts → Заставка Krita…</b>. Export a 2:1 PNG from the editable
+template with its guide layer hidden. After approving Windows administrator access,
+close every Krita instance and wait for confirmation. Restoring brings back the original,
+signed DLLs.</p>
+</body>
+</html>

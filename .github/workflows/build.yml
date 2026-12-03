@@ -1,0 +1,25 @@
+name: Build Windows packages
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: windows-2022
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build installer and plugin ZIP
+        shell: pwsh
+        run: ./build.ps1
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Native-Splash-Switch-Windows-x64
+          path: |
+            dist/Native-Splash-Switch-Setup.exe
+            dist/Native-Splash-Switch-Plugin.zip
+          if-no-files-found: error

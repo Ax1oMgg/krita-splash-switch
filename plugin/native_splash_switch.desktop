@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Service
+ServiceTypes=Krita/PythonPlugin
+X-KDE-Library=native_splash_switch
+X-Python-2-Compatible=false
+X-Krita-Manual=manual.html
+Name=Native Splash Switch
+Name[ru]=Переключатель заставки Krita
+Comment=Replace the startup artwork and artist credit. Windows x64, Krita 5.3.5 (git 1706bc8).
+Comment[ru]=Замена картинки запуска и подписи автора. Windows x64, Krita 5.3.5 (git 1706bc8).
